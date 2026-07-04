@@ -1,6 +1,6 @@
 import React from 'react';
-import { useChat } from '../../contexts/ChatContext';
-import { useAuth } from '../../contexts/AuthContext';
+import { useChat } from '../../hooks/useChat';
+import { useAuth } from '../../hooks/useAuth';
 import Avatar from '../UI/Avatar';
 
 function ChatList() {
