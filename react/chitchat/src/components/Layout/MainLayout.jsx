@@ -1,6 +1,6 @@
 import React from 'react';
-import { useAuth } from '../../contexts/AuthContext';
-import Login from '../Login/Login'; // we'll create this
+import { useAuth } from '../hooks/useAuth';
+import Login from '../components/Login/Login'; // adjust path if needed
 import ChatList from '../Chat/ChatList';
 import ChatWindow from '../Chat/ChatWindow';
 
