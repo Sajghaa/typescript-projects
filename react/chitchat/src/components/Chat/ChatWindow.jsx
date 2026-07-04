@@ -1,6 +1,6 @@
 import React, { useRef, useEffect } from 'react';
-import { useChat } from '../../contexts/ChatContext';
-import { useAuth } from '../../contexts/AuthContext';
+import { useChat } from '../../hooks/useChat';
+import { useAuth } from '../../hooks/useAuth'
 import Message from './Message';
 import MessageInput from './MessageInput';
 
