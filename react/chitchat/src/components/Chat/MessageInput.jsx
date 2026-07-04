@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { useChat } from '../../contexts/ChatContext';
+import { useChat } from '../../hooks/useChat'
 import Button from '../UI/Button';
+
 
 function MessageInput({ contactId }) {
   const [text, setText] = useState('');
